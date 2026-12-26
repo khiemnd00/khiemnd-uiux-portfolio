@@ -1,0 +1,9 @@
+# Local agent skills & lock files (do not publish to portfolio site)
+.agents/
+skills-lock.json
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
