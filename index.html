@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Đình Khiêm — Senior Product Designer | khiemnd-uiux.cv</title>
+  <meta name="description" content="Portfolio của Nguyễn Đình Khiêm — Senior Product Designer (5+ năm kinh nghiệm) tại VietinBank, chuyên Digital Banking, Scalable Design Systems, Omnichannel Experience và UX Writing." />
+  <meta property="og:title" content="Nguyễn Đình Khiêm — Senior Product Designer" />
+  <meta property="og:description" content="Tạo trải nghiệm số trực quan, an toàn và đáng tin cậy cho người dùng tài chính – ngân hàng. VietinBank eFAST, Design Systems & Internal Systems." />
+  <meta property="og:url" content="https://khiemnd-uiux.cv/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B0F17" />
+
+  <!-- Fonts with full Vietnamese diacritic support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN (configured with semantic tokens) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+            sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#06090F',
+              900: '#0B0F17',
+              850: '#0F1522',
+              800: '#101623',
+              750: '#172033',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="text-slate-300 selection:bg-indigo-500/40 selection:text-white">
+  <!-- Skip to main content for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+
+  <!-- Subtle architectural grid overlay -->
+  <div class="pointer-events-none fixed inset-0 bg-grid-pattern z-0" aria-hidden="true"></div>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="mobile-sidebar-backdrop" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-40 hidden lg:hidden" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       TIER 1 (LEFT): Collapsible Desktop Sidebar Navigation
+       ===================================================================== -->
+  <aside id="sidebar" aria-label="Điều hướng chính"
+    class="desktop-sidebar fixed top-0 left-0 bottom-0 z-50 lg:z-30 flex flex-col border-r border-white/[0.07] bg-[#070B12]/90 backdrop-blur-xl -translate-x-full lg:translate-x-0 transition-transform duration-300">
+
+    <!-- Brand & Workspace Identity -->
+    <div class="h-[68px] px-4 flex items-center justify-between border-b border-white/[0.06] shrink-0">
+      <a href="#overview" class="flex items-center gap-3 min-w-0 group" aria-label="khiemnd-uiux.cv — Về đầu trang">
+        <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-400 p-[1px] shrink-0 shadow-lg shadow-indigo-500/20">
+          <div class="h-full w-full rounded-[11px] bg-[#0B0F17] flex items-center justify-center">
+            <span class="font-display font-extrabold text-[11px] tracking-tight text-white">NDK</span>
+          </div>
+        </div>
+        <div class="sidebar-label min-w-0 transition-opacity duration-200">
+          <div class="font-display font-bold text-[13px] text-white tracking-tight truncate">khiemnd-uiux.cv</div>
+          <div class="text-[11px] text-slate-400 truncate">Senior Product Designer</div>
+        </div>
+      </a>
+
+      <button id="mobile-sidebar-close" type="button" aria-label="Đóng menu điều hướng"
+        class="lg:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06] transition-colors">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Availability Status Pill inside sidebar -->
+    <div class="px-3.5 pt-4 pb-2 shrink-0 sidebar-meta">
+      <div class="rounded-xl bg-emerald-500/[0.08] border border-emerald-500/20 px-3 py-2 flex items-center gap-2.5">
+        <span class="relative flex h-2 w-2 shrink-0">
+          <span class="status-dot-pulse absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+        </span>
+        <div class="min-w-0">
+          <div class="text-[11px] font-semibold text-emerald-300 truncate">Sẵn sàng kết nối · Remote</div>
+          <div class="text-[10px] font-mono-tech text-slate-400 truncate">VietinBank · Hà Nội</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Navigation -->
+    <nav class="flex-1 overflow-y-auto px-3 py-3 space-y-5" aria-label="Mục lục portfolio">
+      <div>
+        <div class="sidebar-section-title px-2.5 mb-2 text-[10px] font-mono-tech uppercase tracking-[0.14em] text-slate-500">Không gian làm việc</div>
+        <ul class="space-y-1">
+          <li>
+            <a href="#overview" data-nav="overview" class="sidebar-nav-item active flex items-center gap-3 px-2.5 py-2.5 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>
+              </svg>
+              <span class="sidebar-label flex-1 truncate">Tổng quan</span>
+              <kbd class="sidebar-kbd kbd-badge">1</kbd>
+            </a>
+          </li>
+          <li>
+            <a href="#featured" data-nav="featured" class="sidebar-nav-item flex items-center gap-3 px-2.5 py-2.5 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>
+              </svg>
+              <span class="sidebar-label flex-1 truncate">Dự án tiêu biểu</span>
+              <kbd class="sidebar-kbd kbd-badge">2</kbd>
+            </a>
+          </li>
+          <li>
+            <a href="#archive" data-nav="archive" class="sidebar-nav-item flex items-center gap-3 px-2.5 py-2.5 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/>
+              </svg>
+              <span class="sidebar-label flex-1 truncate">Danh mục (6)</span>
+              <kbd class="sidebar-kbd kbd-badge">3</kbd>
+            </a>
+          </li>
+          <li>
+            <a href="#process" data-nav="process" class="sidebar-nav-item flex items-center gap-3 px-2.5 py-2.5 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>
+              </svg>
+              <span class="sidebar-label flex-1 truncate">Quy trình &amp; Trọng tâm</span>
+              <kbd class="sidebar-kbd kbd-badge">4</kbd>
+            </a>
+          </li>
+          <li>
+            <a href="#about" data-nav="about" class="sidebar-nav-item flex items-center gap-3 px-2.5 py-2.5 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+              </svg>
+              <span class="sidebar-label flex-1 truncate">Về tôi &amp; Liên hệ</span>
+              <kbd class="sidebar-kbd kbd-badge">5</kbd>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="sidebar-section-title px-2.5 mb-2 text-[10px] font-mono-tech uppercase tracking-[0.14em] text-slate-500">Thao tác nhanh</div>
+        <ul class="space-y-1">
+          <li>
+            <button type="button" data-open-palette class="sidebar-nav-item w-full flex items-center gap-3 px-2.5 py-2 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+              </svg>
+              <span class="sidebar-label flex-1 text-left truncate">Tìm nhanh</span>
+              <kbd class="sidebar-kbd kbd-badge">⌘K</kbd>
+            </button>
+          </li>
+          <li>
+            <button type="button" data-copy-email class="sidebar-nav-item w-full flex items-center gap-3 px-2.5 py-2 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span class="sidebar-label flex-1 text-left truncate">Sao chép Email</span>
+              <kbd class="sidebar-kbd kbd-badge">C</kbd>
+            </button>
+          </li>
+          <li>
+            <a href="https://vn.linkedin.com/in/khiemnd00/vi" target="_blank" rel="noopener noreferrer"
+              class="sidebar-nav-item w-full flex items-center gap-3 px-2.5 py-2 rounded-xl border border-transparent text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/[0.04] transition-colors">
+              <svg class="nav-icon w-[18px] h-[18px] shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+              </svg>
+              <span class="sidebar-label flex-1 text-left truncate">LinkedIn</span>
+              <span class="sidebar-kbd text-[11px] text-slate-500" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Bottom Sidebar Footer: Collapse toggle & clock -->
+    <div class="p-3 border-t border-white/[0.06] space-y-2 shrink-0">
+      <div class="sidebar-meta flex items-center justify-between px-2 py-1 text-[11px] text-slate-400">
+        <span>Hà Nội · <span id="local-clock" class="font-mono-tech text-slate-300">--:--</span></span>
+        <span class="font-mono-tech text-[10px] text-slate-500">UTC+7</span>
+      </div>
+      <button id="sidebar-collapse-btn" type="button" aria-label="Thu gọn hoặc mở rộng thanh điều hướng"
+        title="Thu gọn / Mở rộng sidebar ([)"
+        class="hidden lg:flex w-full items-center justify-center gap-2 px-2.5 py-2 rounded-xl border border-white/[0.07] bg-white/[0.02] hover:bg-white/[0.06] text-xs text-slate-300 hover:text-white transition-colors">
+        <svg id="sidebar-collapse-icon" class="w-4 h-4 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9-3 3 3 3"/>
+        </svg>
+        <span class="sidebar-label flex-1 text-left">Thu gọn</span>
+        <kbd class="sidebar-kbd kbd-badge">[</kbd>
+      </button>
+    </div>
+  </aside>
+
+  <!-- =====================================================================
+       MAIN DESKTOP SHELL (Top Tier + Fluid Work Surface)
+       ===================================================================== -->
+  <div class="desktop-main-shell relative z-10 min-h-dvh flex flex-col">
+
+    <!-- TIER 2 (TOP): Sticky Context & Command Bar -->
+    <header class="sticky top-0 z-40 h-[68px] border-b border-white/[0.06] bg-[#0B0F17]/80 backdrop-blur-xl px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+      <!-- Left: Mobile toggle + Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <button id="mobile-sidebar-open" type="button" aria-label="Mở menu điều hướng"
+          class="lg:hidden p-2 rounded-xl border border-white/[0.08] bg-white/[0.03] text-slate-300 hover:text-white hover:bg-white/[0.07] transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h10"/>
+          </svg>
+        </button>
+
+        <div class="flex items-center gap-2 text-xs sm:text-[13px] min-w-0">
+          <span class="font-mono-tech text-slate-500 hidden sm:inline">khiemnd-uiux.cv</span>
+          <span class="text-slate-600 hidden sm:inline" aria-hidden="true">/</span>
+          <span id="current-breadcrumb" class="font-semibold text-white truncate">Tổng quan</span>
+        </div>
+
+        <span class="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/[0.03] border border-white/[0.07] text-[11px] font-mono-tech text-slate-400">
+          <span class="h-1.5 w-1.5 rounded-full bg-cyan-400"></span>
+          Fintech &amp; Digital Banking · 5+ năm KN
+        </span>
+      </div>
+
+      <!-- Right: Command Palette trigger + Primary CTA -->
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <button type="button" data-open-palette
+          class="group flex items-center gap-2.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.07] border border-white/[0.09] hover:border-white/[0.16] text-xs text-slate-400 hover:text-slate-200 transition-colors"
+          aria-label="Mở bảng lệnh tìm kiếm (Command + K)">
+          <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-indigo-400 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+          </svg>
+          <span class="hidden md:inline">Tìm dự án, kỹ năng, lệnh...</span>
+          <span class="inline md:hidden">Tìm</span>
+          <kbd class="kbd-badge hidden sm:inline-flex">⌘K</kbd>
+        </button>
+
+        <button type="button" data-open-contact
+          class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] text-white text-xs sm:text-[13px] font-semibold shadow-lg shadow-indigo-600/25 border border-indigo-400/20 transition-all">
+          <span>Kết nối trao đổi</span>
+          <svg class="w-3.5 h-3.5 hidden sm:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- =================================================================
+         TIER 3 (MAIN VIEWPORT): Fluid Bento Grid Work Surface
+         ================================================================= -->
+    <main id="main-content" class="flex-1 px-4 sm:px-6 lg:px-8 py-6 lg:py-8">
+      <div class="max-w-[1400px] mx-auto space-y-12 lg:space-y-16">
+
+        <!-- =============================================================
+             SECTION 1: HERO & PROOF PRECEDES PITCH (Above the fold)
+             ============================================================= -->
+        <section id="overview" aria-labelledby="hero-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+          <!-- Left Hero Canvas (7 cols) -->
+          <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8 lg:p-10 relative overflow-hidden flex flex-col justify-between">
+            <!-- Ambient Radial Glow -->
+            <div class="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full bg-indigo-500/20 blur-3xl" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute -bottom-28 right-0 h-64 w-64 rounded-full bg-cyan-500/10 blur-3xl" aria-hidden="true"></div>
+
+            <div class="relative space-y-6">
+              <!-- Live Badge + Experience -->
+              <div class="flex flex-wrap items-center gap-2.5">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-xs font-medium text-emerald-300">
+                  <span class="status-dot-pulse h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                  UI/UX Designer @ VietinBank · Remote
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-300">
+                  Senior Product Designer · 5+ năm KN
+                </span>
+              </div>
+
+              <!-- 3-Beat Rhythm: Display Headline + 3 Bullet Outcomes + Explicit CTAs -->
+              <h1 id="hero-heading" class="font-display font-extrabold text-[32px] sm:text-[44px] xl:text-[52px] leading-[1.1] tracking-[-0.03em] text-white">
+                Thiết kế trải nghiệm
+                <span class="bg-gradient-to-r from-indigo-300 via-cyan-300 to-indigo-200 bg-clip-text text-transparent">trực quan &amp; an toàn</span>
+                cho sản phẩm tài chính số.
+              </h1>
+
+              <ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-300 max-w-xl leading-relaxed">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Chuyển hóa nghiệp vụ ngân hàng &amp; fintech phức tạp thành giao diện liền mạch, dễ dùng và tạo dựng niềm tin.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Thực chiến từ nền tảng <strong class="text-white font-semibold">Digital Banking (VietinBank eFAST)</strong>, công cụ tài chính cá nhân đến hệ thống nội bộ.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Trọng tâm: <strong class="text-white font-semibold">Scalable Design Systems</strong>, trải nghiệm đa kênh (<strong class="text-white font-semibold">Omnichannel</strong>) và <strong class="text-white font-semibold">UX Writing</strong>.</span>
+                </li>
+              </ul>
+
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="#featured" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] text-white font-semibold text-sm shadow-lg shadow-indigo-600/30 border border-indigo-400/25 transition-all">
+                  <span>Xem dự án tiêu biểu</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="https://vn.linkedin.com/in/khiemnd00/vi" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.1] text-slate-200 font-medium text-sm transition-colors">
+                  <svg class="w-4 h-4 text-indigo-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <button type="button" data-copy-email class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.1] text-slate-200 font-medium text-sm transition-colors">
+                  <svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span class="font-mono-tech text-[13px]">khiemnd00@gmail.com</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Domain Experience Strip (Real product focus areas) -->
+            <div class="relative mt-8 pt-6 border-t border-white/[0.07]">
+              <p class="text-[11px] font-mono-tech uppercase tracking-[0.14em] text-slate-400 mb-3.5">
+                Lĩnh vực sản phẩm thực chiến
+              </p>
+              <div class="flex flex-wrap items-center gap-2.5 text-xs font-medium">
+                <span class="px-3 py-1.5 rounded-lg bg-indigo-500/10 border border-indigo-500/25 text-indigo-200">VietinBank eFAST</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-slate-300">Digital Banking</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-slate-300">Personal Finance</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-slate-300">Internal Systems</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-slate-300">Design Systems</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-slate-300">UX Writing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Floating Interactive Mockup (5 cols) -->
+          <div class="lg:col-span-5 mockup-stage flex flex-col">
+            <div class="mockup-tilt flex-1 glass-panel rounded-3xl p-5 sm:p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-indigo-500/20 blur-3xl" aria-hidden="true"></div>
+
+              <!-- Mockup Chrome Header + Interactive View Tabs -->
+              <div class="relative flex items-center justify-between gap-2 pb-4 border-b border-white/[0.07]">
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <span class="h-2.5 w-2.5 rounded-full bg-rose-500/70"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-amber-400/70"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-emerald-400/70"></span>
+                </div>
+                <div role="tablist" aria-label="Xem trước góc nhìn thiết kế" class="flex items-center gap-1 bg-black/35 border border-white/[0.07] rounded-xl p-1">
+                  <button type="button" role="tab" aria-selected="true" data-mockup-tab="analytics"
+                    class="mockup-tab px-2.5 py-1 rounded-lg border border-transparent text-[11px] font-medium text-slate-300 hover:text-white transition-colors">
+                    eFAST
+                  </button>
+                  <button type="button" role="tab" aria-selected="false" data-mockup-tab="tokens"
+                    class="mockup-tab px-2.5 py-1 rounded-lg border border-transparent text-[11px] font-medium text-slate-300 hover:text-white transition-colors">
+                    Tokens
+                  </button>
+                  <button type="button" role="tab" aria-selected="false" data-mockup-tab="flow"
+                    class="mockup-tab px-2.5 py-1 rounded-lg border border-transparent text-[11px] font-medium text-slate-300 hover:text-white transition-colors">
+                    Mobile
+                  </button>
+                </div>
+              </div>
+
+              <!-- Dynamic Mockup Canvas Content -->
+              <div id="mockup-canvas" class="relative my-5 flex-1 flex flex-col justify-center">
+                <!-- Panel 1: Corporate Banking Preview (Illustrative Concept) -->
+                <div data-mockup-panel="analytics" class="space-y-4">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div class="text-[11px] font-mono-tech uppercase tracking-wider text-indigo-300">Corporate Banking Concept</div>
+                      <div class="font-display font-bold text-base text-white">Tổng quan dòng tiền &amp; Phê duyệt</div>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-md bg-indigo-500/15 text-indigo-200 border border-indigo-500/25 text-[10px] font-mono-tech">Preview</span>
+                  </div>
+
+                  <div class="grid grid-cols-3 gap-2.5">
+                    <div class="rounded-xl bg-white/[0.03] border border-white/[0.07] p-3">
+                      <div class="text-[10px] text-slate-400">Chờ duyệt</div>
+                      <div class="font-display font-extrabold text-lg text-white font-mono-tech mt-0.5">12 lệnh</div>
+                      <div class="text-[10px] text-amber-300 mt-0.5">Ưu tiên cao</div>
+                    </div>
+                    <div class="rounded-xl bg-white/[0.03] border border-white/[0.07] p-3">
+                      <div class="text-[10px] text-slate-400">Tài khoản</div>
+                      <div class="font-display font-extrabold text-lg text-white font-mono-tech mt-0.5">VND / USD</div>
+                      <div class="text-[10px] text-cyan-400 mt-0.5">Đa tiền tệ</div>
+                    </div>
+                    <div class="rounded-xl bg-indigo-500/15 border border-indigo-500/30 p-3">
+                      <div class="text-[10px] text-indigo-200">Bảo mật</div>
+                      <div class="font-display font-extrabold text-lg text-white font-mono-tech mt-0.5">OTP/Sign</div>
+                      <div class="text-[10px] text-emerald-300 mt-0.5">Phân quyền</div>
+                    </div>
+                  </div>
+
+                  <!-- Mini Cashflow Bar Concept -->
+                  <div class="h-32 rounded-2xl bg-[#070B12]/80 border border-white/[0.06] p-4 flex items-end gap-2">
+                    <div class="flex-1 bg-slate-800/90 rounded-t-md h-[42%]"></div>
+                    <div class="flex-1 bg-slate-800/90 rounded-t-md h-[54%]"></div>
+                    <div class="flex-1 bg-slate-700/80 rounded-t-md h-[46%]"></div>
+                    <div class="flex-1 bg-indigo-900/70 rounded-t-md h-[64%]"></div>
+                    <div class="flex-1 bg-indigo-700/80 rounded-t-md h-[72%]"></div>
+                    <div class="flex-1 bg-indigo-500/90 rounded-t-md h-[80%]"></div>
+                    <div class="flex-1 bg-gradient-to-t from-indigo-600 to-cyan-400 rounded-t-md h-[92%] relative">
+                      <span class="absolute -top-6 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded bg-indigo-950 border border-indigo-400/40 text-[9px] font-mono-tech text-cyan-200 whitespace-nowrap">UI</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 2: Design System Tokens Preview -->
+                <div data-mockup-panel="tokens" class="space-y-4 hidden">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div class="text-[11px] font-mono-tech uppercase tracking-wider text-cyan-300">Scalable Design System</div>
+                      <div class="font-display font-bold text-base text-white">Semantic Tokens &amp; States</div>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-md bg-indigo-500/15 text-indigo-300 border border-indigo-500/25 text-[10px] font-mono-tech">WCAG AA</span>
+                  </div>
+
+                  <div class="grid grid-cols-4 gap-2">
+                    <div class="rounded-xl p-2.5 bg-[#0B0F17] border border-white/10">
+                      <div class="h-8 rounded-lg bg-[#0B0F17] border border-white/15 mb-1.5"></div>
+                      <div class="text-[9px] font-mono-tech text-slate-300">canvas</div>
+                    </div>
+                    <div class="rounded-xl p-2.5 bg-[#0B0F17] border border-white/10">
+                      <div class="h-8 rounded-lg bg-[#6366F1] mb-1.5"></div>
+                      <div class="text-[9px] font-mono-tech text-slate-300">primary</div>
+                    </div>
+                    <div class="rounded-xl p-2.5 bg-[#0B0F17] border border-white/10">
+                      <div class="h-8 rounded-lg bg-[#06B6D4] mb-1.5"></div>
+                      <div class="text-[9px] font-mono-tech text-slate-300">accent</div>
+                    </div>
+                    <div class="rounded-xl p-2.5 bg-[#0B0F17] border border-white/10">
+                      <div class="h-8 rounded-lg bg-[#10B981] mb-1.5"></div>
+                      <div class="text-[9px] font-mono-tech text-slate-300">success</div>
+                    </div>
+                  </div>
+
+                  <div class="rounded-2xl bg-[#070B12]/80 border border-white/[0.06] p-4 space-y-3">
+                    <div class="flex items-center justify-between text-xs">
+                      <span class="text-slate-400">Primary CTA · Rõ ràng</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white font-semibold text-[11px]">Xác nhận lệnh</span>
+                    </div>
+                    <div class="flex items-center justify-between text-xs">
+                      <span class="text-slate-400">Secondary · Ít nhiễu</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-white/[0.06] border border-white/15 text-slate-200 font-medium text-[11px]">Lưu nháp</span>
+                    </div>
+                    <div class="flex items-center justify-between text-xs">
+                      <span class="text-slate-400">Focus Ring · Keyboard</span>
+                      <span class="px-3 py-1.5 rounded-lg bg-indigo-500/15 ring-2 ring-indigo-400 text-indigo-100 font-medium text-[11px]">Đang focus</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 3: Mobile Banking Flow Preview -->
+                <div data-mockup-panel="flow" class="space-y-4 hidden">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div class="text-[11px] font-mono-tech uppercase tracking-wider text-emerald-300">Omnichannel Banking</div>
+                      <div class="font-display font-bold text-base text-white">Ví cá nhân &amp; Giao dịch nhanh</div>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-md bg-cyan-500/15 text-cyan-300 border border-cyan-500/25 text-[10px] font-mono-tech">iOS &amp; Android</span>
+                  </div>
+
+                  <div class="rounded-2xl bg-[#070B12]/90 border border-white/[0.08] p-4 space-y-3.5 max-w-[290px] mx-auto w-full">
+                    <div class="rounded-xl bg-gradient-to-br from-indigo-600/90 via-indigo-700/80 to-cyan-600/80 p-3.5 text-white">
+                      <div class="text-[10px] text-indigo-100/80">Minh họa số dư khả dụng</div>
+                      <div class="font-display font-extrabold text-xl font-mono-tech tracking-tight mt-0.5">48.250.000 ₫</div>
+                      <div class="flex items-center justify-between mt-3 text-[10px] font-mono-tech text-indigo-100/90">
+                        <span>•••• 8888</span>
+                        <span>An toàn · Xác thực</span>
+                      </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 text-center text-[10px] text-slate-300">
+                      <div class="rounded-lg bg-white/[0.04] border border-white/[0.07] py-2">Chuyển tiền</div>
+                      <div class="rounded-lg bg-white/[0.04] border border-white/[0.07] py-2">Quét QR</div>
+                      <div class="rounded-lg bg-white/[0.04] border border-white/[0.07] py-2">Chi tiêu</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mockup Footer Telemetry -->
+              <div class="relative pt-4 border-t border-white/[0.07] flex items-center justify-between text-[11px] font-mono-tech text-slate-400">
+                <span>Interactive UI Preview</span>
+                <span class="text-slate-300">Minh họa ý tưởng · NDA-safe</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Compact Profile Highlights Strip (4-Col Desktop Matrix — truthful!) -->
+        <section aria-label="Tóm tắt hồ sơ năng lực" class="grid grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+          <div class="bento-card rounded-2xl p-5">
+            <div class="flex items-center justify-between text-xs text-slate-400">
+              <span>Kinh nghiệm</span>
+              <span class="font-mono-tech text-indigo-400">Product</span>
+            </div>
+            <div class="font-display font-extrabold text-3xl text-white font-mono-tech mt-2">5+ <span class="text-base font-sans font-semibold text-slate-400">năm</span></div>
+            <div class="text-xs text-slate-400 mt-1">UI/UX &amp; Digital Banking</div>
+          </div>
+          <div class="bento-card rounded-2xl p-5">
+            <div class="flex items-center justify-between text-xs text-slate-400">
+              <span>Hiện tại</span>
+              <span class="font-mono-tech text-emerald-400">Banking</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-2">VietinBank</div>
+            <div class="text-xs text-slate-400 mt-1">Ngân hàng số &amp; Hệ thống nội bộ</div>
+          </div>
+          <div class="bento-card rounded-2xl p-5">
+            <div class="flex items-center justify-between text-xs text-slate-400">
+              <span>Sản phẩm trọng tâm</span>
+              <span class="font-mono-tech text-cyan-400">Flagship</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-2">eFAST</div>
+            <div class="text-xs text-slate-400 mt-1">Corporate Digital Banking</div>
+          </div>
+          <div class="bento-card rounded-2xl p-5">
+            <div class="flex items-center justify-between text-xs text-slate-400">
+              <span>Hình thức làm việc</span>
+              <span class="font-mono-tech text-indigo-300">UTC+7</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-2">Remote</div>
+            <div class="text-xs text-slate-400 mt-1">Hà Nội, Việt Nam &amp; Global</div>
+          </div>
+        </section>
+
+        <!-- =============================================================
+             SECTION 2: FEATURED CASE STUDIES (Asymmetric Bento Grid Matrix)
+             ============================================================= -->
+        <section id="featured" aria-labelledby="featured-heading" class="space-y-6 reveal">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <div class="text-xs font-mono-tech uppercase tracking-[0.14em] text-indigo-400 mb-1.5">Selected Work &amp; Explorations</div>
+              <h2 id="featured-heading" class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl tracking-[-0.02em] text-white">Dự án tiêu biểu</h2>
+            </div>
+            <p class="text-sm text-slate-400 max-w-md">
+              Bao gồm sản phẩm thực tế tại VietinBank (trình bày ở mức an toàn NDA) và các concept nghiên cứu chuyên sâu về tài chính – hệ thống thiết kế.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6">
+
+            <!-- Case 1: 8-Col Hero Feature — VietinBank eFAST (REAL flagship project!) -->
+            <article data-open-project="vietinbank-efast" tabindex="0" role="button" aria-label="Mở case study VietinBank eFAST"
+              class="lg:col-span-8 bento-card bento-card-lift rounded-3xl overflow-hidden flex flex-col cursor-pointer group">
+              <div class="relative aspect-[16/9] sm:aspect-[21/10] w-full overflow-hidden bg-[#070B12]">
+                <img src="assets/case-fintech.jpg" alt="Hình minh họa giao diện dashboard ngân hàng số doanh nghiệp đại diện cho VietinBank eFAST" loading="lazy"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F17] via-[#0B0F17]/30 to-transparent"></div>
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0B0F17]/80 backdrop-blur-md border border-indigo-400/35 text-[11px] font-mono-tech text-indigo-200">VietinBank · Thực tế</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 backdrop-blur-md border border-emerald-500/30 text-[11px] font-mono-tech text-emerald-300">Corporate Digital Banking</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-amber-500/15 backdrop-blur-md border border-amber-500/30 text-[11px] font-mono-tech text-amber-200">NDA-safe</span>
+                </div>
+              </div>
+              <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between gap-4">
+                <div>
+                  <div class="flex items-center justify-between gap-3">
+                    <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-indigo-200 transition-colors">VietinBank eFAST — Ngân hàng số Doanh nghiệp</h3>
+                    <span class="font-mono-tech text-xs text-slate-400 shrink-0">Production</span>
+                  </div>
+                  <p class="text-sm text-slate-300/90 mt-2 max-w-2xl leading-relaxed">
+                    Thiết kế trải nghiệm cho khách hàng doanh nghiệp trên nền tảng ngân hàng số đa kênh: tối ưu hóa luồng giao dịch, quản lý tài khoản, phê duyệt an toàn và làm rõ ngôn ngữ nghiệp vụ (UX Writing).
+                  </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-white/[0.06] text-xs">
+                  <div class="flex flex-wrap gap-x-4 gap-y-1 text-slate-400 font-mono-tech">
+                    <span>UI/UX Design</span><span>Omnichannel</span><span>UX Writing</span>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 font-semibold text-indigo-300 group-hover:translate-x-1 transition-transform">
+                    Xem tóm tắt
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Case 2: 4-Col Vertical Card — Scalable Banking Design System -->
+            <article data-open-project="banking-design-system" tabindex="0" role="button" aria-label="Mở case study Scalable Banking Design System"
+              class="lg:col-span-4 bento-card bento-card-lift rounded-3xl overflow-hidden flex flex-col cursor-pointer group">
+              <div class="relative aspect-[16/10] w-full overflow-hidden bg-[#070B12]">
+                <img src="assets/case-design-system.jpg" alt="Hình minh họa bộ thư viện component và color token cho Design System tài chính" loading="lazy"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F17] via-transparent to-transparent"></div>
+                <div class="absolute top-4 left-4">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0B0F17]/80 backdrop-blur-md border border-white/15 text-[11px] font-mono-tech text-cyan-300">Design System</span>
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-display font-bold text-lg sm:text-xl text-white group-hover:text-cyan-200 transition-colors">Scalable Banking UI System</h3>
+                    <span class="font-mono-tech text-xs text-slate-400">System</span>
+                  </div>
+                  <p class="text-sm text-slate-300/90 mt-2 leading-relaxed">
+                    Khung token, component và nguyên tắc accessibility cho sản phẩm tài chính đa nền tảng — giúp đồng bộ giữa designer và frontend engineer.
+                  </p>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <div class="rounded-xl bg-white/[0.03] border border-white/[0.07] p-3">
+                    <div class="text-[11px] text-slate-400">Cấu trúc token</div>
+                    <div class="font-display font-bold text-sm text-cyan-300 font-mono-tech mt-0.5">3 Layers</div>
+                  </div>
+                  <div class="rounded-xl bg-white/[0.03] border border-white/[0.07] p-3">
+                    <div class="text-[11px] text-slate-400">Tiêu chuẩn</div>
+                    <div class="font-display font-bold text-sm text-white font-mono-tech mt-0.5">WCAG AA</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Case 3: 5-Col Card — Personal Finance Mobile Concept -->
+            <article data-open-project="personal-finance-mobile" tabindex="0" role="button" aria-label="Mở case study Personal Finance & Digital Banking"
+              class="lg:col-span-5 bento-card bento-card-lift rounded-3xl overflow-hidden flex flex-col cursor-pointer group">
+              <div class="relative aspect-[16/10] w-full overflow-hidden bg-[#070B12]">
+                <img src="assets/case-mobile-banking.jpg" alt="Hình minh họa giao diện mobile banking và quản lý chi tiêu cá nhân bằng tiếng Việt" loading="lazy"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F17] via-transparent to-transparent"></div>
+                <div class="absolute top-4 left-4 flex gap-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0B0F17]/80 backdrop-blur-md border border-white/15 text-[11px] font-mono-tech text-indigo-300">Mobile Banking</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-cyan-500/15 backdrop-blur-md border border-cyan-500/30 text-[11px] font-mono-tech text-cyan-200">Personal Finance</span>
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-display font-bold text-xl text-white group-hover:text-indigo-200 transition-colors">Tài chính cá nhân &amp; Quản lý chi tiêu</h3>
+                    <span class="font-mono-tech text-xs text-slate-400">Concept</span>
+                  </div>
+                  <p class="text-sm text-slate-300/90 mt-2 leading-relaxed">
+                    Khám phá giao diện theo dõi số dư, phân loại chi tiêu trực quan và micro-copy gần gũi giúp người dùng nắm bắt tình hình tài chính ngay trong 3 giây.
+                  </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-white/[0.06] text-xs">
+                  <span class="font-mono-tech text-slate-400">iOS · Android · UX Writing</span>
+                  <span class="font-semibold text-indigo-300 group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">Chi tiết →</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Case 4: 7-Col Interactive UI Card — Internal Systems Workspace -->
+            <article data-open-project="internal-ops-system" tabindex="0" role="button" aria-label="Mở case study Hệ thống vận hành & Quản trị nội bộ"
+              class="lg:col-span-7 bento-card bento-card-lift rounded-3xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group overflow-hidden">
+              <div class="pointer-events-none absolute -right-16 -bottom-16 h-60 w-60 rounded-full bg-indigo-500/10 blur-3xl group-hover:bg-indigo-500/20 transition-all" aria-hidden="true"></div>
+
+              <div class="relative flex flex-wrap items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-2.5">
+                  <span class="px-2.5 py-1 rounded-lg bg-indigo-500/15 border border-indigo-500/25 text-[11px] font-mono-tech text-indigo-300">Internal Systems</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-cyan-500/10 border border-cyan-500/25 text-[11px] font-mono-tech text-cyan-300">High-Density UX</span>
+                </div>
+                <span class="font-mono-tech text-xs text-slate-400">Enterprise</span>
+              </div>
+
+              <!-- Embedded Live Mini-Workspace Mockup -->
+              <div class="relative rounded-2xl bg-[#070B12]/90 border border-white/[0.08] p-4 sm:p-5 mb-5 space-y-3">
+                <div class="flex items-center justify-between text-[11px] font-mono-tech text-slate-400 pb-2.5 border-b border-white/[0.06]">
+                  <span>Minh họa hàng đợi phê duyệt nghiệp vụ</span>
+                  <span class="text-emerald-400">Role-based Access</span>
+                </div>
+                <div class="space-y-2 text-xs">
+                  <div class="flex items-center justify-between gap-3 px-3 py-2 rounded-xl bg-indigo-500/10 border border-indigo-500/30">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="h-2 w-2 rounded-full bg-amber-400 shrink-0"></span>
+                      <span class="text-white font-medium truncate">Hồ sơ đối soát cần kiểm tra bước 2 (Maker-Checker)</span>
+                    </div>
+                    <kbd class="kbd-badge shrink-0">↵</kbd>
+                  </div>
+                  <div class="flex items-center justify-between gap-3 px-3 py-2 rounded-xl bg-white/[0.02] border border-white/[0.06]">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="h-2 w-2 rounded-full bg-cyan-400 shrink-0"></span>
+                      <span class="text-slate-300 truncate">Cấu hình hạn mức &amp; phân quyền người dùng doanh nghiệp</span>
+                    </div>
+                    <span class="font-mono-tech text-[10px] text-slate-400 shrink-0">Đang xử lý</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-3 px-3 py-2 rounded-xl bg-white/[0.02] border border-white/[0.06]">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="h-2 w-2 rounded-full bg-emerald-400 shrink-0"></span>
+                      <span class="text-slate-300 truncate">Xuất báo cáo tổng hợp định kỳ &amp; nhật ký audit</span>
+                    </div>
+                    <span class="font-mono-tech text-[10px] text-emerald-400 shrink-0">Hoàn tất</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div>
+                  <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-indigo-200 transition-colors">Hệ thống vận hành nội bộ (Internal Systems)</h3>
+                  <p class="text-sm text-slate-300/90 mt-1.5 max-w-xl leading-relaxed">
+                    Tối giản thao tác cho nhân viên nghiệp vụ trên các công cụ nội bộ phức tạp: bảng lọc đa điều kiện, phân quyền rõ ràng (Maker–Checker) và hỗ trợ phím tắt tốc độ cao.
+                  </p>
+                </div>
+                <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-300 shrink-0 group-hover:translate-x-1 transition-transform">
+                  Xem tóm tắt →
+                </span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- =============================================================
+             SECTION 3: DENSE PROJECT INDEX TABLE (Blueprint B)
+             With search (/), filter chips, sort, checkboxes & Floating Batch Bar
+             ============================================================= -->
+        <section id="archive" aria-labelledby="archive-heading" class="space-y-5 reveal">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <div class="text-xs font-mono-tech uppercase tracking-[0.14em] text-cyan-400 mb-1.5">Project Index · Experience &amp; Concepts</div>
+              <h2 id="archive-heading" class="font-display font-bold text-2xl sm:text-3xl tracking-[-0.02em] text-white">Danh mục dự án &amp; nghiên cứu</h2>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-400 max-w-md">
+              Nhấn <kbd class="kbd-badge mx-0.5">/</kbd> để tìm nhanh. Chọn từ 2 mục trở lên để so sánh song song hoặc xuất bản tóm tắt JSON.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-3xl overflow-hidden">
+            <!-- Toolbar: Filters + Search -->
+            <div class="p-4 sm:p-5 border-b border-white/[0.06] bg-[#0F1522]/60 flex flex-col xl:flex-row xl:items-center justify-between gap-4">
+              <div id="filter-chips" class="flex flex-wrap items-center gap-2" role="group" aria-label="Lọc dự án theo lĩnh vực">
+                <!-- Populated by JS -->
+              </div>
+
+              <div class="flex items-center gap-2.5">
+                <div class="relative flex-1 sm:w-72">
+                  <svg class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+                  </svg>
+                  <label for="archive-search" class="sr-only">Tìm dự án trong danh mục</label>
+                  <input id="archive-search" type="search" placeholder="Tìm tên dự án, nền tảng, vai trò..."
+                    class="w-full pl-9 pr-9 py-2 rounded-xl bg-[#06090F]/80 border border-white/[0.1] text-xs sm:text-[13px] text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none transition-colors" />
+                  <kbd class="kbd-badge absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none">/</kbd>
+                </div>
+                <span id="archive-count" class="text-xs font-mono-tech text-slate-400 whitespace-nowrap" aria-live="polite">6 mục</span>
+              </div>
+            </div>
+
+            <!-- Table Wrapper -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse min-w-[760px]">
+                <thead class="sticky top-0 bg-[#0D1320]/95 backdrop-blur-md">
+                  <tr class="border-b border-white/[0.07] text-[11px] font-mono-tech uppercase tracking-wider text-slate-400">
+                    <th class="py-3.5 pl-5 pr-2 w-11">
+                      <label class="inline-flex items-center cursor-pointer" title="Chọn tất cả">
+                        <span class="sr-only">Chọn tất cả dự án</span>
+                        <input id="select-all-projects" type="checkbox" class="custom-checkbox" />
+                      </label>
+                    </th>
+                    <th class="py-3.5 px-3">Dự án &amp; Tổ chức</th>
+                    <th class="py-3.5 px-3">Lĩnh vực</th>
+                    <th class="py-3.5 px-3">Vai trò</th>
+                    <th class="py-3.5 px-3">Trọng tâm thiết kế</th>
+                    <th class="py-3.5 px-3">
+                      <button type="button" data-sort="year" class="inline-flex items-center gap-1 hover:text-white transition-colors">
+                        Giai đoạn
+                        <span id="sort-year-indicator" class="text-indigo-400" aria-hidden="true">↓</span>
+                      </button>
+                    </th>
+                    <th class="py-3.5 pl-3 pr-5 text-right">Loại</th>
+                  </tr>
+                </thead>
+                <tbody id="archive-tbody" class="divide-y divide-white/[0.05] text-[13px]">
+                  <!-- Rendered dynamically by app.js -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Empty state -->
+            <div id="archive-empty" class="hidden p-10 text-center space-y-3">
+              <p class="text-sm text-slate-300 font-medium">Không tìm thấy dự án khớp bộ lọc hiện tại.</p>
+              <button id="archive-reset-btn" type="button" class="px-4 py-2 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/[0.1] text-xs text-white font-medium transition-colors">
+                Xóa bộ lọc tìm kiếm
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================
+             SECTION 4: DESIGN PROCESS & INTERESTS (Bento 4-Stage)
+             ============================================================= -->
+        <section id="process" aria-labelledby="process-heading" class="space-y-6 reveal">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <div class="text-xs font-mono-tech uppercase tracking-[0.14em] text-indigo-400 mb-1.5">Design Philosophy · How I Work</div>
+              <h2 id="process-heading" class="font-display font-bold text-2xl sm:text-3xl tracking-[-0.02em] text-white">Cầu nối giữa người dùng &amp; logic nghiệp vụ</h2>
+            </div>
+            <p class="text-sm text-slate-400 max-w-md">
+              UX tốt không chỉ là giao diện đẹp — mà là tạo ra những tương tác có ý nghĩa, mang lại giá trị và niềm tin cho người dùng tài chính.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+            <div class="bento-card rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="h-10 w-10 rounded-xl bg-indigo-500/15 border border-indigo-500/25 flex items-center justify-center text-indigo-300">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-500">01</span>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white">Thấu hiểu nghiệp vụ</h3>
+                <p class="text-[13px] text-slate-400 mt-2 leading-relaxed">Làm việc sát với PO, BA, Risk &amp; Compliance để nắm rõ quy trình, ràng buộc pháp lý và điểm đau thật sự.</p>
+              </div>
+              <div class="pt-3 border-t border-white/[0.06] text-[11px] font-mono-tech text-indigo-300">Business Logic ↔ User Needs</div>
+            </div>
+
+            <div class="bento-card rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="h-10 w-10 rounded-xl bg-cyan-500/15 border border-cyan-500/25 flex items-center justify-center text-cyan-300">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4M17.5 10v4"/></svg>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-500">02</span>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white">Kiến trúc đa kênh</h3>
+                <p class="text-[13px] text-slate-400 mt-2 leading-relaxed">Thiết kế luồng thông tin xuyên suốt giữa Web Desktop và Mobile App, xử lý đầy đủ trạng thái biên và lỗi.</p>
+              </div>
+              <div class="pt-3 border-t border-white/[0.06] text-[11px] font-mono-tech text-cyan-300">Omnichannel Experience</div>
+            </div>
+
+            <div class="bento-card rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="h-10 w-10 rounded-xl bg-indigo-500/15 border border-indigo-500/25 flex items-center justify-center text-indigo-300">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-500">03</span>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white">Hệ thống thiết kế</h3>
+                <p class="text-[13px] text-slate-400 mt-2 leading-relaxed">Xây dựng component, biến màu, typography &amp; UX Writing nhất quán để sản phẩm dễ mở rộng theo quy mô.</p>
+              </div>
+              <div class="pt-3 border-t border-white/[0.06] text-[11px] font-mono-tech text-indigo-300">Scalable Design Systems</div>
+            </div>
+
+            <div class="bento-card rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="h-10 w-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-300">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-500">04</span>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white">Bảo mật &amp; Handoff</h3>
+                <p class="text-[13px] text-slate-400 mt-2 leading-relaxed">Cân bằng giữa an toàn giao dịch và sự thuận tiện; đồng hành chặt chẽ với dev trong review và kiểm thử UI.</p>
+              </div>
+              <div class="pt-3 border-t border-white/[0.06] text-[11px] font-mono-tech text-emerald-300">Trust, QA &amp; Refinement</div>
+            </div>
+          </div>
+
+          <!-- Current Focus Areas + Core Capabilities Bento Row -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6">
+            <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-7 flex flex-col justify-between gap-5">
+              <div>
+                <div class="text-xs font-mono-tech uppercase tracking-[0.14em] text-cyan-400">Quan tâm hiện tại</div>
+                <h3 class="font-display font-bold text-xl sm:text-2xl text-white mt-1.5">3 chủ đề tôi đang tập trung đào sâu</h3>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="rounded-2xl bg-white/[0.03] border border-white/[0.08] p-4 space-y-1.5">
+                  <div class="font-mono-tech text-[11px] text-indigo-300">01 · Systems</div>
+                  <div class="font-display font-bold text-sm text-white">Scalable Design Systems</div>
+                  <p class="text-xs text-slate-400 leading-relaxed">Quản trị token, component linh hoạt cho nhiều phân hệ sản phẩm.</p>
+                </div>
+                <div class="rounded-2xl bg-white/[0.03] border border-white/[0.08] p-4 space-y-1.5">
+                  <div class="font-mono-tech text-[11px] text-cyan-300">02 · Journeys</div>
+                  <div class="font-display font-bold text-sm text-white">Omnichannel Experience</div>
+                  <p class="text-xs text-slate-400 leading-relaxed">Trải nghiệm nhất quán giữa Web doanh nghiệp, Mobile App và điểm chạm hỗ trợ.</p>
+                </div>
+                <div class="rounded-2xl bg-white/[0.03] border border-white/[0.08] p-4 space-y-1.5">
+                  <div class="font-mono-tech text-[11px] text-emerald-300">03 · Language</div>
+                  <div class="font-display font-bold text-sm text-white">UX Writing</div>
+                  <p class="text-xs text-slate-400 leading-relaxed">Biến thuật ngữ tài chính khó hiểu thành microcopy rõ ràng, tăng gắn kết.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 glass-panel rounded-3xl p-6 sm:p-7 flex flex-col justify-between gap-5">
+              <div>
+                <div class="text-xs font-mono-tech uppercase tracking-[0.14em] text-indigo-400">Kỹ năng &amp; Công cụ</div>
+                <h3 class="font-display font-bold text-xl text-white mt-1.5">Product Design Toolkit</h3>
+                <p class="text-[13px] text-slate-400 mt-1">Làm việc chặt chẽ với PM, BA và đội ngũ kỹ thuật.</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">Figma &amp; Variables</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">Design Systems</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">Digital Banking UX</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">Omnichannel Flows</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">UX Writing</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">Information Architecture</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">Interactive Prototyping</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/[0.08] text-xs font-mono-tech text-slate-200">WCAG 2.2 AA</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================
+             SECTION 5: ABOUT & CONTACT BENTO
+             ============================================================= -->
+        <section id="about" aria-labelledby="about-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 reveal">
+          <!-- About Card with Portrait -->
+          <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start">
+            <div class="w-full sm:w-48 aspect-[4/5] sm:aspect-[3/4] rounded-2xl overflow-hidden border border-white/[0.1] bg-[#070B12] shrink-0">
+              <img src="assets/designer-portrait.jpg" alt="Ảnh minh họa chân dung Senior Product Designer" loading="lazy"
+                class="w-full h-full object-cover object-[50%_18%]" />
+            </div>
+            <div class="space-y-4 flex-1">
+              <div class="text-xs font-mono-tech uppercase tracking-[0.14em] text-indigo-400">Về tôi</div>
+              <h2 id="about-heading" class="font-display font-bold text-2xl sm:text-3xl text-white">Nguyễn Đình Khiêm</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Xin chào! Tôi là <strong class="text-white font-semibold">Senior Product Designer</strong> với hơn 5 năm kinh nghiệm, hiện đang làm UI/UX Designer tại <strong class="text-white font-semibold">VietinBank</strong> — tập trung thiết kế những trải nghiệm số mượt mà, an toàn và tạo tác động thực tế trên các nền tảng tài chính.
+              </p>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                Với kinh nghiệm thực chiến từ giao diện ngân hàng số, công cụ tài chính cá nhân đến hệ thống nội bộ, tôi luôn tìm cách kết nối hài hòa giữa nhu cầu người dùng và logic nghiệp vụ thông qua tư duy thiết kế chỉn chu.
+              </p>
+              <div class="grid grid-cols-2 gap-3 pt-2 text-xs">
+                <div class="rounded-xl bg-white/[0.03] border border-white/[0.06] p-3">
+                  <div class="text-slate-400">Địa điểm</div>
+                  <div class="text-white font-semibold mt-0.5">Hà Nội · Remote</div>
+                </div>
+                <div class="rounded-xl bg-white/[0.03] border border-white/[0.06] p-3">
+                  <div class="text-slate-400">Kết nối</div>
+                  <a href="https://vn.linkedin.com/in/khiemnd00/vi" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:text-indigo-200 font-semibold mt-0.5 inline-flex items-center gap-1">
+                    LinkedIn ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact CTA Card -->
+          <div class="lg:col-span-5 glass-panel rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+            <div class="pointer-events-none absolute -top-20 -right-20 h-56 w-56 rounded-full bg-indigo-500/20 blur-3xl" aria-hidden="true"></div>
+            <div class="relative space-y-4">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-xs font-medium text-emerald-300">
+                <span class="status-dot-pulse h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                Luôn cởi mở trao đổi Remote
+              </span>
+              <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight">Cùng trao đổi về design, fintech &amp; trải nghiệm số</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Dù là hợp tác dự án Remote, chia sẻ về Design Systems hay thảo luận cơ hội sản phẩm tài chính mới — hãy gửi email hoặc kết nối qua LinkedIn nhé.
+              </p>
+            </div>
+
+            <div class="relative space-y-3 pt-6">
+              <button type="button" data-open-contact
+                class="w-full py-3.5 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.99] text-white font-semibold text-sm shadow-lg shadow-indigo-600/30 border border-indigo-400/25 transition-all flex items-center justify-center gap-2">
+                <span>Soạn tin nhắn liên hệ</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" data-copy-email
+                class="w-full py-3 px-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.09] text-slate-200 text-xs font-mono-tech transition-colors flex items-center justify-between">
+                <span>khiemnd00@gmail.com</span>
+                <span class="text-indigo-300 font-sans font-semibold">Sao chép</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="pt-6 pb-10 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="font-display font-bold text-white">khiemnd-uiux.cv</span>
+            <span class="text-slate-600">·</span>
+            <span>© 2026 Nguyễn Đình Khiêm</span>
+            <span class="text-slate-600">·</span>
+            <a href="https://vn.linkedin.com/in/khiemnd00/vi" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">LinkedIn ↗</a>
+          </div>
+          <div class="flex flex-wrap items-center gap-4">
+            <span class="font-mono-tech text-[11px] text-slate-400">Phím tắt: <kbd class="kbd-badge mx-0.5">⌘K</kbd> <kbd class="kbd-badge mx-0.5">/</kbd> <kbd class="kbd-badge mx-0.5">[</kbd> <kbd class="kbd-badge mx-0.5">Esc</kbd></span>
+            <a href="#overview" class="hover:text-white transition-colors">Lên đầu ↑</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- =====================================================================
+       FLOATING DOCKED BATCH ACTION BAR (Shown when 2+ archive rows selected)
+       ===================================================================== -->
+  <div id="batch-action-bar" role="region" aria-label="Thao tác hàng loạt với dự án đã chọn"
+    class="batch-bar fixed bottom-6 left-1/2 z-[45] px-4 sm:px-5 py-3 rounded-2xl bg-[#141D2F]/95 backdrop-blur-xl border border-indigo-500/45 shadow-2xl shadow-black/80 flex items-center gap-3 sm:gap-4 text-xs max-w-[95vw]">
+    <span class="font-semibold text-white whitespace-nowrap"><span id="batch-count" class="text-indigo-300 font-mono-tech">0</span> mục đã chọn</span>
+    <span class="h-4 w-px bg-white/15 shrink-0" aria-hidden="true"></span>
+    <button id="batch-compare-btn" type="button" class="text-indigo-200 hover:text-white font-semibold whitespace-nowrap transition-colors">So sánh song song</button>
+    <button id="batch-export-btn" type="button" class="text-slate-300 hover:text-white font-medium whitespace-nowrap transition-colors hidden sm:inline">Xuất JSON</button>
+    <button id="batch-clear-btn" type="button" class="text-rose-300 hover:text-rose-200 font-medium whitespace-nowrap transition-colors">Bỏ chọn</button>
+  </div>
+
+  <!-- =====================================================================
+       CASE STUDY SLIDE-OVER DRAWER
+       ===================================================================== -->
+  <div id="project-drawer-backdrop" class="overlay-backdrop fixed inset-0 z-[60] bg-black/70 backdrop-blur-sm flex justify-end" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div id="project-drawer" class="drawer-panel w-full max-w-2xl h-full bg-[#0C121E] border-l border-white/[0.1] shadow-2xl flex flex-col">
+      <!-- Drawer Header -->
+      <div class="px-6 py-4 border-b border-white/[0.07] flex items-center justify-between gap-4 shrink-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="drawer-category" class="px-2.5 py-1 rounded-lg bg-indigo-500/15 border border-indigo-500/25 text-[11px] font-mono-tech text-indigo-300 truncate">Digital Banking</span>
+          <span id="drawer-year" class="text-xs font-mono-tech text-slate-400">Production</span>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="drawer-prev-btn" type="button" aria-label="Dự án trước" title="Trước (←)"
+            class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06] transition-colors">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button id="drawer-next-btn" type="button" aria-label="Dự án tiếp theo" title="Tiếp (→)"
+            class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06] transition-colors">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <button id="drawer-close-btn" type="button" aria-label="Đóng chi tiết dự án"
+            class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06] transition-colors ml-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Drawer Body (populated dynamically) -->
+      <div id="drawer-body" class="flex-1 overflow-y-auto p-6 space-y-6"></div>
+
+      <!-- Drawer Footer -->
+      <div class="px-6 py-4 border-t border-white/[0.07] bg-[#090D16] flex items-center justify-between gap-3 shrink-0">
+        <span class="text-[11px] font-mono-tech text-slate-400 hidden sm:inline">Dùng phím <kbd class="kbd-badge mx-0.5">←</kbd> <kbd class="kbd-badge mx-0.5">→</kbd> để chuyển mục</span>
+        <button type="button" data-open-contact class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors">
+          Trao đổi thêm qua email
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       SIDE-BY-SIDE COMPARE MODAL (Triggered from Floating Batch Bar)
+       ===================================================================== -->
+  <div id="compare-modal-backdrop" class="overlay-backdrop fixed inset-0 z-[60] bg-black/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" aria-hidden="true">
+    <div class="modal-card w-full max-w-4xl max-h-[85dvh] rounded-3xl glass-panel-solid flex flex-col overflow-hidden">
+      <div class="px-6 py-4 border-b border-white/[0.08] flex items-center justify-between">
+        <h2 id="compare-modal-title" class="font-display font-bold text-lg text-white">So sánh các mục đã chọn</h2>
+        <button id="compare-close-btn" type="button" aria-label="Đóng bảng so sánh" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="compare-modal-body" class="p-6 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CONTACT MODAL (Opens user email client with pre-filled brief!)
+       ===================================================================== -->
+  <div id="contact-modal-backdrop" class="overlay-backdrop fixed inset-0 z-[60] bg-black/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" aria-hidden="true">
+    <div class="modal-card w-full max-w-lg rounded-3xl glass-panel-solid overflow-hidden">
+      <div class="px-6 py-5 border-b border-white/[0.08] flex items-center justify-between">
+        <div>
+          <h2 id="contact-modal-title" class="font-display font-bold text-xl text-white">Kết nối với Nguyễn Đình Khiêm</h2>
+          <p class="text-xs text-slate-400 mt-0.5">Tin nhắn sẽ mở ứng dụng email gửi thẳng tới khiemnd00@gmail.com.</p>
+        </div>
+        <button id="contact-close-btn" type="button" aria-label="Đóng biểu mẫu liên hệ" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="contact-form" novalidate class="p-6 space-y-4">
+        <div id="form-error-summary" tabindex="-1" role="alert" class="hidden rounded-xl bg-rose-500/10 border border-rose-500/30 p-3.5 text-xs text-rose-200 space-y-1"></div>
+
+        <div>
+          <label for="contact-name" class="block text-xs font-medium text-slate-200 mb-1.5">Họ và tên <span class="text-rose-400">*</span></label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Tên của bạn"
+            aria-describedby="contact-name-error"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-[#06090F]/80 border border-white/[0.12] text-sm text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none" />
+          <p id="contact-name-error" class="hidden mt-1.5 text-xs text-rose-300"></p>
+        </div>
+
+        <div>
+          <label for="contact-email" class="block text-xs font-medium text-slate-200 mb-1.5">Email của bạn <span class="text-rose-400">*</span></label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="ban@company.com"
+            aria-describedby="contact-email-error"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-[#06090F]/80 border border-white/[0.12] text-sm text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none" />
+          <p id="contact-email-error" class="hidden mt-1.5 text-xs text-rose-300"></p>
+        </div>
+
+        <div>
+          <label for="contact-scope" class="block text-xs font-medium text-slate-200 mb-1.5">Chủ đề trao đổi</label>
+          <select id="contact-scope" name="scope"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-[#06090F] border border-white/[0.12] text-sm text-white focus:border-indigo-500 focus:outline-none">
+            <option value="Hợp tác dự án Remote">Hợp tác dự án Remote</option>
+            <option value="Design Systems & UX Architecture">Design Systems &amp; UX Architecture</option>
+            <option value="Sản phẩm Fintech / Digital Banking">Sản phẩm Fintech / Digital Banking</option>
+            <option value="Cơ hội việc làm / Kết nối">Cơ hội việc làm / Kết nối</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="contact-message" class="block text-xs font-medium text-slate-200 mb-1.5">Nội dung tin nhắn <span class="text-rose-400">*</span></label>
+          <textarea id="contact-message" name="message" rows="3" placeholder="Chia sẻ ngắn về sản phẩm, mục tiêu hoặc chủ đề bạn muốn trao đổi..."
+            aria-describedby="contact-message-error"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-[#06090F]/80 border border-white/[0.12] text-sm text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none resize-none"></textarea>
+          <p id="contact-message-error" class="hidden mt-1.5 text-xs text-rose-300"></p>
+        </div>
+
+        <div class="flex items-center justify-end gap-2.5 pt-2">
+          <button id="contact-cancel-btn" type="button" class="px-4 py-2.5 rounded-xl border border-white/[0.1] bg-white/[0.03] hover:bg-white/[0.07] text-xs font-medium text-slate-300 hover:text-white transition-colors">
+            Hủy
+          </button>
+          <button id="contact-submit-btn" type="submit" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white shadow-lg shadow-indigo-600/25 transition-all inline-flex items-center gap-2">
+            <span>Mở email &amp; Gửi</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       COMMAND PALETTE (⌘K / Ctrl+K)
+       ===================================================================== -->
+  <div id="palette-backdrop" class="overlay-backdrop fixed inset-0 z-[70] bg-black/75 backdrop-blur-sm flex items-start justify-center pt-[12vh] px-4" role="dialog" aria-modal="true" aria-label="Bảng lệnh tìm nhanh" aria-hidden="true">
+    <div class="modal-card w-full max-w-xl rounded-2xl glass-panel-solid overflow-hidden shadow-2xl">
+      <div class="flex items-center gap-3 px-4 py-3.5 border-b border-white/[0.08]">
+        <svg class="w-4 h-4 text-indigo-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+        </svg>
+        <label for="palette-input" class="sr-only">Nhập từ khóa tìm dự án hoặc lệnh</label>
+        <input id="palette-input" type="text" placeholder="Tìm dự án, nhảy tới mục, hoặc chạy lệnh..."
+          class="flex-1 bg-transparent text-sm text-white placeholder-slate-400 focus:outline-none" autocomplete="off" />
+        <kbd class="kbd-badge">Esc</kbd>
+      </div>
+      <div id="palette-results" role="listbox" class="max-h-80 overflow-y-auto p-2 space-y-1"></div>
+      <div class="px-4 py-2.5 border-t border-white/[0.06] bg-[#080C14] flex items-center justify-between text-[11px] font-mono-tech text-slate-400">
+        <span><kbd class="kbd-badge mr-1">↑</kbd><kbd class="kbd-badge mr-1">↓</kbd> Di chuyển · <kbd class="kbd-badge mr-1">↵</kbd> Chọn</span>
+        <span>khiemnd-uiux.cv Command OS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION REGION (aria-live polite)
+       ===================================================================== -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true" class="fixed top-20 right-4 sm:right-6 z-[80] flex flex-col gap-2 pointer-events-none"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
