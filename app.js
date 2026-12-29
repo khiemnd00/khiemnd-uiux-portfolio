@@ -14,6 +14,85 @@
      ------------------------------------------------------------------------ */
   const PROJECTS = [
     {
+      id: 'vietinbank-lc-journey',
+      title: 'Hành trình LC — Tài trợ thương mại (BPM)',
+      client: 'VietinBank · M2S01',
+      category: 'Trade Finance',
+      role: 'Senior UI/UX Designer',
+      year: 2026,
+      periodLabel: '2025 – 2026',
+      focusLabel: 'BPM · LC Journey · SWIFT 2026',
+      status: 'PRODUCTION',
+      image: 'assets/case-lc-journey.jpg',
+      summary:
+        'Tái thiết kế toàn diện trải nghiệm xử lý Hành trình Thư tín dụng (LC — Letter of Credit) trên hệ thống nội bộ VietinBank BPM (MVP 3 & MVP 4), đồng bộ dữ liệu hai chiều với VietinBank eFAST — bao phủ từ khởi tạo, sửa đổi LC (chính thức & rà soát song song/nối tiếp), kiểm tra cấm vận AML, chuẩn điện SWIFT 2026 đến thanh toán Bộ chứng từ & UPAS LC.',
+      problem:
+        'Nghiệp vụ Tài trợ thương mại (LC nhập khẩu/xuất khẩu) có mật độ dữ liệu cực lớn, nhiều điều khoản SWIFT phức tạp và đòi hỏi phối hợp chặt chẽ qua nhiều vai trò chuyên môn (RM/QHKH, TTTM, HTTD, TT TTTM) giữa Chi nhánh và Hội sở. Giao diện cũ dễ gây quá tải nhận thức, khó theo dõi tiến độ giữa các phòng ban và tiềm ẩn sai sót khi luân chuyển hồ sơ giữa eFAST và BPM.',
+      solution:
+        'Tái cấu trúc không gian làm việc (New Design) theo hướng phân tầng rõ ràng: thanh trạng thái đa vai trò ngay đầu hồ sơ (RM · TTTM · HTTD · TT TTTM), banner định vị bước hiện tại, hệ thống form Accordion thu gọn theo ngữ cảnh kèm tooltip giải thích nghiệp vụ tại chỗ, modal tra cứu nhanh (CIF, mã ngành, số tài khoản, người hưởng) và thanh hành động cố định (Đệ trình, Chuyển trả eFAST, Chuyển luồng, Lưu) cùng bộ modal xác nhận an toàn.',
+      highlights: [
+        { label: 'Phạm vi', value: 'MVP 3 & 4', note: 'Sửa đổi · AML · Thanh toán' },
+        { label: 'Phân vai', value: '4 Roles', note: 'RM · TTTM · HTTD · TT TTTM' },
+        { label: 'Tiêu chuẩn', value: 'SWIFT 2026', note: 'Đồng bộ BPM ↔ eFAST' },
+      ],
+      modules: [
+        {
+          phase: 'MVP 3',
+          name: 'Sửa đổi LC (Chính thức & Rà soát)',
+          desc: 'Hàng đợi công việc, khởi tạo sửa đổi, bước Thu thập → Hoàn thiện hỗ trợ luồng rà soát song song và nối tiếp.',
+        },
+        {
+          phase: 'SWIFT',
+          name: 'Chuẩn hóa điện SWIFT 2026',
+          desc: 'Cấu trúc lại biểu mẫu điều khoản, dung sai giá trị LC và màn hình LC Details cho cả luồng Phát hành & Sửa đổi.',
+        },
+        {
+          phase: 'MVP 4',
+          name: 'Kiểm tra tuân thủ & Check AML',
+          desc: 'Tích hợp tra cứu cấm vận, hiển thị kết quả HIT/NO HIT, chấm điểm rủi ro AML và quản lý bên liên quan ngay trên hồ sơ.',
+        },
+        {
+          phase: 'MVP 4',
+          name: 'Thanh toán LC & UPAS LC (BCT)',
+          desc: 'Xử lý xuyên suốt Chi nhánh ↔ Hội sở: Kiểm tra BCT, Thông báo sơ bộ, Trả lời sai sót, Chấp nhận & Thanh toán BCT/UPAS LC.',
+        },
+      ],
+      gallery: [
+        {
+          src: 'assets/lc-screen-queue.jpg',
+          title: 'Hàng đợi công việc cần xử lý',
+          tag: 'MVP 3 · Sửa đổi LC',
+          caption: 'Quản lý tập trung hồ sơ LC nhập khẩu/xuất khẩu, bộ lọc đa tiêu chí (BPM, eFAST, Số LC, CIF) và phân tách rõ vai trò RM / TTTM.',
+        },
+        {
+          src: 'assets/lc-screen-collect.jpg',
+          title: 'Chi tiết hồ sơ — Bước thu thập đa vai trò',
+          tag: 'Multi-role UX',
+          caption: 'Thanh trạng thái RM · TTTM · HTTD · TT TTTM, banner ngữ cảnh bước xử lý, form Accordion thu gọn và tooltip giải thích nghiệp vụ tại chỗ.',
+        },
+        {
+          src: 'assets/lc-screen-init.jpg',
+          title: 'Modal Khởi tạo sửa đổi LC',
+          tag: 'Quick Lookup',
+          caption: 'Tra cứu và chọn nhanh hồ sơ LC gốc theo CIF, BIC Code, người hưởng và phương thức cấp tín dụng ngay trong luồng làm việc.',
+        },
+        {
+          src: 'assets/lc-screen-payment.jpg',
+          title: 'Hành trình Thanh toán LC & Bộ chứng từ',
+          tag: 'MVP 4 · BCT & UPAS',
+          caption: 'Theo dõi tập trung các giao dịch Thanh toán BCT, Chấp nhận BCT, Thông báo sơ bộ và đồng bộ số giao dịch eFAST ↔ BPM.',
+        },
+      ],
+      deliverables: [
+        'Trade Finance UX',
+        'BPM Enterprise Workspace',
+        'Multi-Role Workflows',
+        'SWIFT 2026 & AML UI',
+        'High-Density Forms',
+        'Design System Components',
+      ],
+    },
+    {
       id: 'vietinbank-efast',
       title: 'VietinBank eFAST',
       client: 'VietinBank',
@@ -159,7 +238,7 @@
     },
   ];
 
-  const CATEGORIES = ['Tất cả', 'Digital Banking', 'Design System', 'Personal Finance', 'Internal Systems', 'Omnichannel', 'UX Writing'];
+  const CATEGORIES = ['Tất cả', 'Trade Finance', 'Digital Banking', 'Design System', 'Personal Finance', 'Internal Systems', 'Omnichannel', 'UX Writing'];
 
   /* ------------------------------------------------------------------------
      2. STATE & ELEMENT REFERENCES
@@ -585,9 +664,67 @@
   }
 
   /* ------------------------------------------------------------------------
-     11. CASE STUDY SLIDE-OVER DRAWER
+     11. CASE STUDY SLIDE-OVER DRAWER & NATIVE DIALOG LIGHTBOX
      ------------------------------------------------------------------------ */
   const drawerBackdrop = $('#project-drawer-backdrop');
+  const lightboxDialog = $('#image-lightbox');
+  let activeLightboxItems = [];
+  let activeLightboxIndex = 0;
+
+  function renderLightboxSlide() {
+    const item = activeLightboxItems[activeLightboxIndex];
+    if (!item || !lightboxDialog) return;
+    const img = $('#lightbox-img');
+    const tag = $('#lightbox-tag');
+    const title = $('#lightbox-title');
+    const caption = $('#lightbox-caption');
+    const counter = $('#lightbox-counter');
+    if (img) {
+      img.src = item.src;
+      img.alt = item.title;
+    }
+    if (tag) tag.textContent = item.tag || 'UI Screen';
+    if (title) title.textContent = item.title || '';
+    if (caption) caption.textContent = item.caption || '';
+    if (counter) counter.textContent = `${activeLightboxIndex + 1} / ${activeLightboxItems.length}`;
+  }
+
+  function openLightbox(items, startIndex = 0) {
+    if (!lightboxDialog || !items || items.length === 0) return;
+    activeLightboxItems = items;
+    activeLightboxIndex = Math.max(0, Math.min(startIndex, items.length - 1));
+    renderLightboxSlide();
+    if (!lightboxDialog.open) {
+      lightboxDialog.showModal();
+    }
+  }
+
+  function stepLightbox(delta) {
+    if (!lightboxDialog?.open || activeLightboxItems.length <= 1) return;
+    activeLightboxIndex = (activeLightboxIndex + delta + activeLightboxItems.length) % activeLightboxItems.length;
+    renderLightboxSlide();
+  }
+
+  $('#lightbox-prev-btn')?.addEventListener('click', () => stepLightbox(-1));
+  $('#lightbox-next-btn')?.addEventListener('click', () => stepLightbox(1));
+  lightboxDialog?.addEventListener('close', () => {
+    lightboxDialog.returnValue = '';
+  });
+
+  // Progressive fallback for light-dismiss (closedby="any") in browsers without native support
+  if (lightboxDialog && !('closedBy' in HTMLDialogElement.prototype)) {
+    const isOutside = (e, dialog) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    lightboxDialog.addEventListener('pointerdown', (e) => {
+      pressedOutside = isOutside(e, lightboxDialog);
+    });
+    lightboxDialog.addEventListener('pointerup', (e) => {
+      if (pressedOutside && isOutside(e, lightboxDialog)) lightboxDialog.close();
+    });
+  }
 
   function renderDrawerContent(project) {
     $('#drawer-category').textContent = project.category;
@@ -595,7 +732,7 @@
     const body = $('#drawer-body');
     const visualBlock = project.image
       ? `<div class="rounded-2xl overflow-hidden border border-white/[0.1] aspect-[16/9] bg-[#06090F]">
-           <img src="${project.image}" alt="Hình minh họa cho ${escapeHtml(project.title)}" class="w-full h-full object-cover" />
+           <img src="${project.image}" alt="Hình minh họa cho ${escapeHtml(project.title)}" decoding="async" class="w-full h-full object-cover" />
          </div>`
       : `<div class="rounded-2xl border border-white/[0.08] bg-gradient-to-br from-indigo-950/60 via-[#0B1220] to-cyan-950/40 p-6 flex items-center justify-between gap-3">
            <div>
@@ -604,6 +741,63 @@
            </div>
            <span class="px-3 py-1 rounded-lg bg-white/[0.06] border border-white/10 font-mono-tech text-xs text-slate-300 shrink-0">${escapeHtml(project.status)}</span>
          </div>`;
+
+    const modulesBlock = project.modules?.length
+      ? `<div class="space-y-3">
+           <h3 class="text-xs font-mono-tech uppercase tracking-wider text-cyan-300">Kiến trúc hành trình &amp; Phân hệ</h3>
+           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+             ${project.modules.map((mod) => `
+               <div class="rounded-2xl bg-white/[0.025] border border-white/[0.08] p-4 space-y-1.5">
+                 <span class="inline-block px-2 py-0.5 rounded-md bg-cyan-500/10 border border-cyan-500/25 text-[10px] font-mono-tech text-cyan-300">${escapeHtml(mod.phase)}</span>
+                 <div class="font-display font-bold text-sm text-white">${escapeHtml(mod.name)}</div>
+                 <p class="text-xs text-slate-400 leading-relaxed">${escapeHtml(mod.desc)}</p>
+               </div>
+             `).join('')}
+           </div>
+         </div>`
+      : '';
+
+    const galleryBlock = project.gallery?.length
+      ? `<div class="space-y-3" data-drawer-gallery>
+           <div class="flex items-center justify-between gap-2">
+             <h3 class="text-xs font-mono-tech uppercase tracking-wider text-indigo-300">Màn hình thiết kế thực tế (${project.gallery.length} màn hình)</h3>
+             <button type="button" data-gallery-zoom class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.05] hover:bg-indigo-600/30 border border-white/[0.1] text-[11px] font-medium text-slate-200 hover:text-white transition-colors">
+               <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+               <span>Xem toàn màn hình</span>
+             </button>
+           </div>
+
+           <div class="rounded-2xl overflow-hidden border border-white/[0.1] bg-[#06090F]">
+             <button type="button" data-gallery-stage aria-label="Phóng to màn hình thiết kế" class="block w-full text-left group relative focus:outline-none">
+               <div class="aspect-[16/10] w-full overflow-hidden bg-[#06090F]">
+                 <img data-gallery-main-img src="${project.gallery[0].src}" alt="${escapeHtml(project.gallery[0].title)}" decoding="async" class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.015]" />
+               </div>
+               <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-[#06090F]/85 backdrop-blur-md border border-white/15 text-[10px] font-mono-tech text-slate-200 group-hover:border-indigo-400/50">
+                 Nhấn để phóng to ↗
+               </span>
+             </button>
+             <div class="p-4 border-t border-white/[0.07] bg-[#0A101C] space-y-1">
+               <div class="flex items-center justify-between gap-2">
+                 <div data-gallery-main-title class="font-display font-bold text-sm text-white">${escapeHtml(project.gallery[0].title)}</div>
+                 <span data-gallery-main-tag class="px-2 py-0.5 rounded bg-indigo-500/15 border border-indigo-500/25 text-[10px] font-mono-tech text-indigo-200 shrink-0">${escapeHtml(project.gallery[0].tag)}</span>
+               </div>
+               <p data-gallery-main-caption class="text-xs text-slate-400 leading-relaxed">${escapeHtml(project.gallery[0].caption)}</p>
+             </div>
+           </div>
+
+           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" role="tablist" aria-label="Chọn màn hình giao diện">
+             ${project.gallery.map((item, idx) => `
+               <button type="button" role="tab" aria-selected="${idx === 0}" data-gallery-thumb="${idx}"
+                 class="gallery-thumb rounded-xl overflow-hidden border text-left transition-all bg-[#06090F] ${idx === 0 ? 'border-indigo-400 ring-1 ring-indigo-400/40' : 'border-white/[0.09] hover:border-white/25 opacity-75 hover:opacity-100'}">
+                 <div class="aspect-[16/10] w-full overflow-hidden bg-[#0A101C]">
+                   <img src="${item.src}" alt="${escapeHtml(item.title)}" loading="lazy" decoding="async" class="w-full h-full object-cover object-top" />
+                 </div>
+                 <div class="px-2 py-1.5 text-[10px] font-medium text-slate-200 truncate">${escapeHtml(item.title)}</div>
+               </button>
+             `).join('')}
+           </div>
+         </div>`
+      : '';
 
     body.innerHTML = `
       <div class="space-y-2">
@@ -624,6 +818,10 @@
         `).join('')}
       </div>
 
+      ${modulesBlock}
+
+      ${galleryBlock}
+
       <div class="space-y-4">
         <div class="rounded-2xl bg-white/[0.02] border border-white/[0.06] p-5">
           <h3 class="text-xs font-mono-tech uppercase tracking-wider text-rose-300 mb-2">Bối cảnh &amp; Thách thức</h3>
@@ -642,6 +840,48 @@
         </div>
       </div>
     `;
+
+    // Wire interactive gallery switcher & native lightbox
+    if (project.gallery?.length) {
+      let currentIdx = 0;
+      const galleryRoot = $('[data-drawer-gallery]', body);
+      const mainImg = $('[data-gallery-main-img]', galleryRoot);
+      const mainTitle = $('[data-gallery-main-title]', galleryRoot);
+      const mainTag = $('[data-gallery-main-tag]', galleryRoot);
+      const mainCaption = $('[data-gallery-main-caption]', galleryRoot);
+      const thumbs = $$('[data-gallery-thumb]', galleryRoot);
+
+      const selectSlide = (idx) => {
+        const slide = project.gallery[idx];
+        if (!slide) return;
+        currentIdx = idx;
+        if (mainImg) {
+          mainImg.src = slide.src;
+          mainImg.alt = slide.title;
+        }
+        if (mainTitle) mainTitle.textContent = slide.title;
+        if (mainTag) mainTag.textContent = slide.tag;
+        if (mainCaption) mainCaption.textContent = slide.caption;
+        thumbs.forEach((btn, i) => {
+          const isActive = i === idx;
+          btn.setAttribute('aria-selected', String(isActive));
+          btn.classList.toggle('border-indigo-400', isActive);
+          btn.classList.toggle('ring-1', isActive);
+          btn.classList.toggle('ring-indigo-400/40', isActive);
+          btn.classList.toggle('border-white/[0.09]', !isActive);
+          btn.classList.toggle('opacity-75', !isActive);
+        });
+      };
+
+      thumbs.forEach((btn) => {
+        btn.addEventListener('click', () => selectSlide(Number(btn.getAttribute('data-gallery-thumb'))));
+      });
+
+      const triggerLightbox = () => openLightbox(project.gallery, currentIdx);
+      $('[data-gallery-stage]', galleryRoot)?.addEventListener('click', triggerLightbox);
+      $('[data-gallery-zoom]', galleryRoot)?.addEventListener('click', triggerLightbox);
+    }
+
     body.scrollTop = 0;
   }
 
@@ -679,8 +919,8 @@
     if (e.target === drawerBackdrop) closeProjectDrawer();
   });
 
-  // Bind featured Bento cards (click + Enter/Space)
-  $$('#featured [data-open-project]').forEach((card) => {
+  // Bind hero & featured project cards/triggers (click + Enter/Space)
+  $$('#overview [data-open-project], #featured [data-open-project]').forEach((card) => {
     const id = card.getAttribute('data-open-project');
     card.addEventListener('click', () => openProjectDrawer(id));
     card.addEventListener('keydown', (e) => {
@@ -849,7 +1089,7 @@
   function getPaletteCommands() {
     const navItems = [
       { group: 'Điều hướng', title: 'Tổng quan (Hero & Lĩnh vực)', hint: '1', action: () => { location.hash = '#overview'; } },
-      { group: 'Điều hướng', title: 'Dự án tiêu biểu (VietinBank eFAST)', hint: '2', action: () => { location.hash = '#featured'; } },
+      { group: 'Điều hướng', title: 'Dự án tiêu biểu (Hành trình LC & eFAST)', hint: '2', action: () => { location.hash = '#featured'; } },
       { group: 'Điều hướng', title: 'Danh mục dự án & nghiên cứu', hint: '3', action: () => { location.hash = '#archive'; } },
       { group: 'Điều hướng', title: 'Quy trình & Trọng tâm', hint: '4', action: () => { location.hash = '#process'; } },
       { group: 'Điều hướng', title: 'Về tôi & Liên hệ', hint: '5', action: () => { location.hash = '#about'; } },
@@ -953,6 +1193,18 @@
      15. GLOBAL KEYBOARD SHORTCUTS
      ------------------------------------------------------------------------ */
   document.addEventListener('keydown', (e) => {
+    // Let the native <dialog> lightbox own keyboard navigation while open
+    if (lightboxDialog?.open) {
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        stepLightbox(-1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        stepLightbox(1);
+      }
+      return;
+    }
+
     const tag = (e.target?.tagName || '').toLowerCase();
     const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable;
 

@@ -345,6 +345,36 @@ body.sidebar-collapsed .sidebar-section-title {
   opacity: 1;
 }
 
+/* Native <dialog> Lightbox (Top Layer + Scroll Containment) */
+dialog.lightbox-dialog {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  max-width: min(1240px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  width: 100%;
+  overflow: visible;
+}
+
+dialog.lightbox-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.lightbox-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.lightbox-dialog::backdrop {
+  background: rgba(4, 7, 13, 0.86);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
 /* Floating Batch Bar */
 .batch-bar {
   transform: translate(-50%, 140%);
